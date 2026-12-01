@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Rwanda Journeys | Rwanda Adventures</title>
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="nav">
+      <div class="logo">
+        <span class="logo-icon">🇷🇼</span>
+        <span class="logo-text">Rwanda Adventures</span>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#hero">Rwanda</a></li>
+        <li><a href="#journeys">Journeys</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#about">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="cta-button">Start Planning</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION WITH VIDEO BACKGROUND -->
+  <section class="hero" id="hero">
+    <video
+      class="hero-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="DOCs/hero-rwanda-mountains.jpg"
+    >
+      <source src="DOCs/hero-rwanda (1).mp4" type="video/mp4" />
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Tailor-made travel • Rwanda</p>
+        <h1>Luxury Journeys in the Land of a Thousand Hills</h1>
+        <p class="hero-subtitle">
+          From close-up gorilla encounters in Volcanoes National Park to sunsets
+          over Lake Kivu and Big Five safaris in Akagera, we design private
+          journeys that reveal the very best of Rwanda.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#journeys" class="btn-primary">View Signature Journeys</a>
+          <a href="#contact" class="btn-secondary">Plan a Custom Trip</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">7–12</span>
+            <span class="stat-label">Ideal trip length (days)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">Jun–Sep • Dec–Feb</span>
+            <span class="stat-label">Best time to visit</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">Private & Luxury</span>
+            <span class="stat-label">Travel style</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h2>Your Rwanda Specialist</h2>
+        <p>
+          Share your travel style and we’ll design a trip around your interests,
+          pace, and budget.
+        </p>
+
+        <form class="hero-form">
+          <label>
+            <span>Trip focus</span>
+            <select>
+              <option>Gorilla trekking & primates</option>
+              <option>Safari & wildlife</option>
+              <option>Lakes & relaxation</option>
+              <option>Hiking & adventure</option>
+              <option>Family journey</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Trip length</span>
+            <select>
+              <option>5–7 days</option>
+              <option>8–10 days</option>
+              <option>11–14 days</option>
+              <option>15+ days</option>
+            </select>
+          </label>
+
+          <label>
+            <span>When would you like to travel?</span>
+            <input type="text" placeholder="e.g. July 2026, flexible" />
+          </label>
+
+          <a href="#contact" class="btn-primary hero-form-btn">Talk to a Planner</a>
+          <p class="hero-note">
+            No obligation • Tailor-made itinerary • Local expertise
+          </p>
+        </form>
+      </aside>
+    </div>
+  </section>
+
+  <!-- WHY TRAVEL TO RWANDA -->
+  <section class="intro" id="why-rwanda">
+    <div class="intro-inner">
+      <div class="intro-text">
+        <span class="section-badge">Why Rwanda</span>
+        <h2>Why Travel to Rwanda</h2>
+        <p>
+          Rwanda is compact yet incredibly diverse. Within a single journey you
+          can trek endangered mountain gorillas, track chimpanzees in ancient
+          rainforest, glide along peaceful lakes, and explore classic savanna
+          alive with wildlife.
+        </p>
+        <p>
+          We curate routes that balance immersive experiences with time to slow
+          down, connect with local culture, and enjoy Rwanda’s warm hospitality
+          and exceptional lodges.
+        </p>
+
+        <ul class="intro-list">
+          <li>World-class gorilla trekking in Volcanoes National Park</li>
+          <li>Authentic Big Five safaris in Akagera National Park</li>
+          <li>Serene lakeside retreats on Lake Kivu</li>
+          <li>Misty rainforest walks in Nyungwe National Park</li>
+        </ul>
+      </div>
+
+      <div class="intro-image">
+        <img
+          src="DOCs/rwanda-landscape.jpg"
+          alt="Sunlit hills and lakes in Rwanda"
+        />
+        <div class="image-caption">
+          The rolling hills of Rwanda at golden hour
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNATURE JOURNEYS -->
+  <section class="journeys" id="journeys">
+    <div class="section-header">
+      <span class="section-badge">Signature Rwanda Journeys</span>
+      <h2>Sample itineraries to inspire your trip</h2>
+      <p>Every journey is tailor-made for you.</p>
+    </div>
+
+    <div class="journeys-grid">
+      <!-- Card 1 -->
+      <article class="journey-card">
+        <div class="journey-image">
+          <img
+            src="DOCs/gorilla-trekking.jpg"
+            alt="Gorilla in Volcanoes National Park"
+          />
+          <div class="journey-overlay">
+            <span class="journey-tag">Most Popular</span>
+          </div>
+        </div>
+        <div class="journey-content">
+          <div class="journey-header">
+            <h3>Gorillas & Volcanoes</h3>
+            <span class="journey-price">6–8 days • Volcanoes</span>
+          </div>
+          <p class="journey-meta">
+            Volcanoes National Park
+          </p>
+          <p>
+            Spend unhurried days in the Virunga Mountains with guided gorilla
+            and golden monkey treks, cultural visits, and lodge time overlooking
+            mist-covered peaks.
+          </p>
+          <ul class="journey-features">
+            <li>1–2 gorilla treks with expert trackers</li>
+            <li>Golden monkey tracking & forest walks</li>
+            <li>Charms of Musanze & local village experiences</li>
+          </ul>
+          <a href="#contact" class="journey-link">Enquire about this journey →</a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="journey-card">
+        <div class="journey-image">
+          <img
+            src="DOCs/lake-kivu.jpg"
+            alt="Lake Kivu at sunset"
+          />
+          <div class="journey-overlay">
+            <span class="journey-tag">Relaxed Pace</span>
+          </div>
+        </div>
+        <div class="journey-content">
+          <div class="journey-header">
+            <h3>Gorillas & Lake Kivu Escape</h3>
+            <span class="journey-price">8–10 days • Volcanoes & Kivu</span>
+          </div>
+          <p class="journey-meta">
+            Volcanoes & Lake Kivu
+          </p>
+          <p>
+            Combine the thrill of gorilla trekking with time on the shores of
+            Lake Kivu — boat trips, coffee farms, and slow sunsets over the
+            water.
+          </p>
+          <ul class="journey-features">
+            <li>Gorilla trekking in Volcanoes National Park</li>
+            <li>2–3 nights on Lake Kivu</li>
+            <li>Optional kayaking, boat tours & coffee experiences</li>
+          </ul>
+          <a href="#contact" class="journey-link">Enquire about this journey →</a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="journey-card">
+        <div class="journey-image">
+          <img
+            src="DOCs/akagera-safari.jpg"
+            alt="Elephants in Akagera National Park"
+          />
+          <div class="journey-overlay">
+            <span class="journey-tag">Safari & Gorillas</span>
+          </div>
+        </div>
+        <div class="journey-content">
+          <div class="journey-header">
+            <h3>Rwanda Safari & Gorillas</h3>
+            <span class="journey-price">9–12 days • Akagera & Volcanoes</span>
+          </div>
+          <p class="journey-meta">
+            Akagera & Volcanoes
+          </p>
+          <p>
+            Experience classic African safari in Akagera followed by gorilla
+            trekking in the Virungas for a perfectly balanced wildlife
+            adventure.
+          </p>
+          <ul class="journey-features">
+            <li>Game drives & boating in Akagera</li>
+            <li>Chance to see the Big Five</li>
+            <li>Gorilla trek finale in Volcanoes National Park</li>
+          </ul>
+          <a href="#contact" class="journey-link">Enquire about this journey →</a>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="journey-card">
+        <div class="journey-image">
+          <img
+            src="DOCs/nyungwe-forest.jpg"
+            alt="Rainforest canopy in Nyungwe"
+          />
+          <div class="journey-overlay">
+            <span class="journey-tag">Rainforest, Primates & Lakes</span>
+          </div>
+        </div>
+        <div class="journey-content">
+          <div class="journey-header">
+            <h3>Rainforest, Primates & Lakes</h3>
+            <span class="journey-price">
+              10–12 days • Nyungwe, Kivu & Volcanoes
+            </span>
+          </div>
+          <p class="journey-meta">
+            Nyungwe, Lake Kivu & Volcanoes
+          </p>
+          <p>
+            Track chimpanzees in Nyungwe, walk canopy bridges, unwind by Lake
+            Kivu, and finish with an unforgettable gorilla trek.
+          </p>
+          <ul class="journey-features">
+            <li>Chimpanzee tracking & canopy walk</li>
+            <li>Tea plantations & misty highlands</li>
+            <li>Gorilla trekking finale in Volcanoes</li>
+          </ul>
+          <a href="#contact" class="journey-link">Enquire about this journey →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- WHY TRAVEL WITH US -->
+  <section class="why-us" id="about">
+    <div class="section-header section-header-light">
+      <span class="section-badge light">Why Travel With Us</span>
+      <h2>Why Travel with Rwanda Adventures</h2>
+      <p>
+        Thoughtful, detail-driven journeys designed by people who know Rwanda
+        well.
+      </p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <h3>Tailor-Made Itineraries</h3>
+        <p>
+          Every trip is designed from scratch to match your dates, pace, and
+          interests: wildlife, culture, hiking, or pure relaxation.
+        </p>
+      </div>
+      <div class="why-card">
+        <h3>Trusted Local Partners</h3>
+        <p>
+          We work with carefully chosen guides, drivers, and lodges who
+          prioritize safety, comfort, and authentic experiences.
+        </p>
+      </div>
+      <div class="why-card">
+        <h3>Seamless Logistics</h3>
+        <p>
+          From permits and transfers to lodge coordination and special requests,
+          we handle the details so you can focus on the journey.
+        </p>
+      </div>
+      <div class="why-card">
+        <h3>Responsible Travel</h3>
+        <p>
+          Your visit supports conservation and community initiatives across
+          Rwanda, making sure your trip has a positive impact.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY DESTINATIONS -->
+  <section class="destinations" id="destinations">
+    <div class="section-header">
+      <span class="section-badge">Key Rwanda Destinations</span>
+      <h2>Combine these regions to build your ideal journey</h2>
+      <p>
+        A perfectly balanced trip might include some or all of these iconic
+        regions.
+      </p>
+    </div>
+
+    <div class="destinations-grid">
+      <article class="destination-card">
+        <div class="destination-image">
+          <img
+            src="DOCs/volcanoes-national-park.jpg"
+            alt="Virunga volcanoes and forest in Rwanda"
+          />
+        </div>
+        <div class="destination-content">
+          <h3>Volcanoes National Park</h3>
+          <p>
+            Rwanda’s most famous park and home to endangered mountain gorillas,
+            bamboo forests, and misty volcanic peaks.
+          </p>
+          <div class="destination-tags">
+            <span class="tag">Gorilla Trekking</span>
+            <span class="tag">Golden Monkeys</span>
+            <span class="tag">Hiking</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="destination-card">
+        <div class="destination-image">
+          <img
+            src="DOCs/destination-lake-kivu.jpg"
+            alt="Lake Kivu shoreline at sunset"
+          />
+        </div>
+        <div class="destination-content">
+          <h3>Lake Kivu</h3>
+          <p>
+            A tranquil lakeside escape with fishing villages, coffee farms, and
+            golden sunsets. Ideal after gorilla trekking.
+          </p>
+          <div class="destination-tags">
+            <span class="tag">Relaxation</span>
+            <span class="tag">Boat Trips</span>
+            <span class="tag">Coffee Tours</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="destination-card">
+        <div class="destination-image">
+          <img
+            src="DOCs/destination-akagera.jpg"
+            alt="Wildlife and savanna in Akagera National Park"
+          />
+        </div>
+        <div class="destination-content">
+          <h3>Akagera National Park</h3>
+          <p>
+            Rolling savanna and lakes home to lions, elephants, rhinos,
+            buffalo, and abundant birdlife. A superb safari complement to
+            gorilla trekking.
+          </p>
+          <div class="destination-tags">
+            <span class="tag">Big Five Safari</span>
+            <span class="tag">Boat Safaris</span>
+            <span class="tag">Scenic Drives</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="destination-card">
+        <div class="destination-image">
+          <img
+            src="DOCs/destination-nyungwe.jpg"
+            alt="Dense rainforest in Nyungwe National Park"
+          />
+        </div>
+        <div class="destination-content">
+          <h3>Nyungwe National Park</h3>
+          <p>
+            One of Africa’s oldest rainforests: home to chimpanzees, colobus
+            monkeys, countless birds, and a breathtaking canopy walkway.
+          </p>
+          <div class="destination-tags">
+            <span class="tag">Primates</span>
+            <span class="tag">Canopy Walk</span>
+            <span class="tag">Birding</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-header">
+      <span class="section-badge">What Our Travelers Say</span>
+      <h2>Real feedback from guests who explored Rwanda with us</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <article class="testimonial-card">
+        <div class="testimonial-rating">★★★★★</div>
+        <p class="testimonial-text">
+          “From the moment we landed in Kigali to our final sunrise over Lake
+          Kivu, everything flowed so smoothly. The gorilla trek was emotional,
+          and our guide’s knowledge made the experience even more meaningful.”
+        </p>
+        <p class="testimonial-author">— Sarah J., United States</p>
+      </article>
+
+      <article class="testimonial-card">
+        <div class="testimonial-rating">★★★★★</div>
+        <p class="testimonial-text">
+          “We loved the balance of safari in Akagera, rainforest in Nyungwe, and
+          time to relax by the lake. Rwanda Adventures truly listened to what we
+          wanted and built the trip around us.”
+        </p>
+        <p class="testimonial-author">— Daniel & Mei, Singapore</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-badge">Plan Your Rwanda Journey</span>
+      <h2>Tell us a little about your ideal trip</h2>
+      <p>We’ll start shaping a tailor-made itinerary just for you.</p>
+    </div>
+
+    <div class="contact-inner">
+      <form class="contact-form">
+        <div class="form-row">
+          <label>
+            <span>Name</span>
+            <input type="text" placeholder="Your full name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" placeholder="you@example.com" required />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            <span>Approximate dates</span>
+            <input type="text" placeholder="e.g. July 2026, flexible" />
+          </label>
+          <label>
+            <span>Country of residence</span>
+            <input type="text" placeholder="e.g. United States" />
+          </label>
+        </div>
+
+        <label>
+          <span>Interests</span>
+          <textarea
+            rows="4"
+            placeholder="Tell us what you’d love to experience in Rwanda..."
+          ></textarea>
+        </label>
+
+        <button type="submit" class="btn-primary">Submit Enquiry</button>
+        <p class="contact-note">
+          We typically respond within one business day.
+        </p>
+      </form>
+
+      <div class="contact-info">
+        <div class="contact-card">
+          <h3>Contact Details</h3>
+          <p>Email: <strong>info@rwandaadventures.com</strong></p>
+          <p>Phone: <strong>+250 123 456 789</strong></p>
+          <p>Based in: <strong>Kigali, Rwanda</strong></p>
+          <p class="contact-small">
+            All enquiries are handled personally by our Rwanda specialists.
+          </p>
+        </div>
+
+        <div class="contact-card secondary">
+          <h3>Why book with us?</h3>
+          <ul class="benefit-list">
+            <li>✓ Tailor-made itineraries</li>
+            <li>✓ Carefully selected lodges & guides</li>
+            <li>✓ 24/7 on-trip support</li>
+            <li>✓ Positive impact travel</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <span class="logo-icon">🇷🇼</span>
+          <span class="logo-text">Rwanda Adventures</span>
+        </div>
+        <p class="footer-desc">
+          Private, tailor-made journeys through Rwanda’s volcanoes, lakes,
+          parks, and rivers.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#journeys">Signature Journeys</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#about">Why Travel With Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Travel Themes</h4>
+        <ul>
+          <li>Gorilla Trekking & Primates</li>
+          <li>Safari & Wildlife</li>
+          <li>Lakes & Relaxation</li>
+          <li>Adventure & Hiking</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Stay in Touch</h4>
+        <p>Sign up for inspiration and travel tips for Rwanda.</p>
+        <input
+          type="email"
+          class="footer-input"
+          placeholder="Email address"
+        />
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Rwanda Adventures. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
